@@ -6,8 +6,8 @@
 # The DMG comes from the public th0mps0nty/draftly-releases repo; bump
 # `version` and `sha256` from each Release's SHA256SUMS.txt.
 cask "draftly" do
-  version "1.0.14"
-  sha256 "6388b500ccc76838d92c8739210fcec7e970a284e9edd9efcfb6d5523d5c2d26"
+  version "1.0.15"
+  sha256 "38fb92819701d008ac5ed1a85ad77929135203818034068041e2d8b318a41d97"
 
   url "https://github.com/th0mps0nty/draftly-releases/releases/download/desktop-v#{version}/Draftly-#{version}.dmg"
   name "Draftly CAD"
